@@ -1,0 +1,10 @@
+huggingface_hub>=0.25
+matplotlib>=3.7
+numpy>=1.24
+opencv-python-headless>=4.8
+pycocotools>=2.0
+pytest>=7
+scikit-image>=0.21
+scipy>=1.10
+torch>=2.1
+torchvision>=0.16

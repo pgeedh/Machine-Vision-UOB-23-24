@@ -1,0 +1,10 @@
+{
+  "a_min": 125,
+  "s_min": 120,
+  "v_min": 20,
+  "hue_max": 20,
+  "open_size": 1,
+  "close_size": 7,
+  "peak_distance": 7,
+  "min_area": 220
+}
